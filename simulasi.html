@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulasi Monte Carlo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Simulasi Monte Carlo</h1>
+  <h3>Model M/M/1 — Kedatangan & Pelayanan Eksponensial</h3>
+
+  <label>Jumlah Pelanggan</label><br>
+  <input type="number" id="jumlahPelanggan" placeholder="Contoh: 60"><br>
+
+  <label>Rentang Waktu Operasi (menit)</label><br>
+  <input type="number" id="rentangWaktu" placeholder="Contoh: 120"><br>
+
+  <label>Rata-rata Waktu Pelayanan (menit)</label><br>
+  <input type="number" id="waktuPelayanan" placeholder="Contoh: 5"><br>
+
+  <button onclick="simulasiMonteCarlo()">Jalankan Simulasi</button>
+
+  <pre id="hasilSimulasi"></pre>
+</body>
+</html>

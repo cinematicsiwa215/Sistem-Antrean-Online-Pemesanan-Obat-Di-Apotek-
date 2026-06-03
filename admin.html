@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Admin Apotek</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Panel Admin Apotek</h1>
+  <h3>Login Admin</h3>
+  <p>Masukkan email admin apotek Anda</p>
+
+  <input type="email" id="emailAdmin" placeholder="admin@apotek.rs.id"><br>
+  <button onclick="panggilAwal()">Masuk ke Panel Admin</button>
+
+  <h3>Kelola Antrian</h3>
+  <button onclick="panggilAwal()">Panggil Nomor Awal</button><br>
+  <input type="number" id="pilihNomor" placeholder="Nomor Antrian"><br>
+  <button onclick="panggilNomor()">Panggil Nomor Tertentu</button>
+
+  <p id="hasilAdmin"></p>
+</body>
+</html>

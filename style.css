@@ -1,0 +1,159 @@
+body {
+  background-color: #BCD9A2;
+  font-family: 'Nunito', sans-serif;
+  color: #FEFFD3;
+  text-align: center;
+  padding: 30px;
+}
+
+.logo img {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+h3 {
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #6D9E51;
+  color: #FEFFD3;
+  text-decoration: none;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 50px;
+  font-family: 'DM Mono', monospace;
+}
+
+/* Card utama */
+.page-card {
+  background-color: #ffffff;
+  border: 3px solid #6D9E51;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 40px auto;
+  width: 520px; /* diperlebar */
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Tab header memanjang penuh */
+.tab-header {
+  display: flex;
+  align-items: center;
+  background-color: #6D9E51;
+  color: #FEFFD3;
+  padding: 12px 20px;
+  border-radius: 16px 16px 0 0;
+  margin: -30px -30px 20px -30px; /* menempel di atas card */
+}
+
+/* Tombol back di kiri */
+.back-btn {
+  background: none;
+  border: none;
+  color: #FEFFD3;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 15px;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Logo + judul rata kiri */
+.logo-icon {
+  width: 26px;
+  height: 26px;
+  margin-right: 10px;
+}
+
+.tab-title {
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  color: #FEFFD3;
+}
+
+/* Teks di area putih hijau gelap */
+.page-card h1,
+.page-card h3,
+.page-card p,
+.page-card footer {
+  color: #6D9E51;
+}
+
+/* Form rata kiri */
+.form-group {
+  margin: 15px auto;
+  text-align: left;
+  width: 80%; /* supaya kotak isian tidak terlalu panjang */
+}
+
+label {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: #6D9E51;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  max-width: 300px; /* kotak isian dipendekkan */
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #6D9E51;
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Tombol */
+button {
+  background-color: #6D9E51;
+  color: #FEFFD3;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  transition: background 0.2s ease, transform 0.1s ease;
+  width: 80%; /* tombol juga pas di tengah */
+}
+
+button:hover {
+  background-color: #5a8443;
+  transform: scale(1.02);
+}

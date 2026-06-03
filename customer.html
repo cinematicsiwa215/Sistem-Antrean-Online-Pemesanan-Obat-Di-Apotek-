@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Antrian Pasien</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-card">
+  <!-- Tab Header -->
+  <div class="tab-header">
+    <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+    <img src="logo-pasien.png" alt="Logo Pasien" class="logo-icon">
+    <span class="tab-title">Customer / Pasien</span>
+  </div>
+
+  <body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+    <img src="logo-pasien.png" alt="Logo Pasien" class="logo-icon">
+    <span class="nav-title">Customer / Pasien</span>
+  </div>
+
+  <!-- Card Utama -->
+  <div class="page-card">
+    <h1>Antrian Pasien</h1>
+    <h3>Ambil Nomor Antrian</h3>
+    <p>Isi data resep Anda</p>
+
+    <div class="form-group">
+      <label for="idPasien">ID Pasien</label>
+      <input type="text" id="idPasien" placeholder="Contoh: P-00123">
+    </div>
+
+    <div class="form-group">
+      <label for="idResep">ID Resep</label>
+      <input type="text" id="idResep" placeholder="Contoh: RX-20240501-007">
+    </div>
+
+    <button onclick="ambilNomor()">Daftar Antrian Sekarang</button>
+
+    <footer>
+      <small>Setelah mendaftar, Anda akan mendapat nomor antrian dan dapat memantau status di sini.</small>
+    </footer>
+  </div>
+</body>
+</div>
+
+</div>
+</body>
+</html>
